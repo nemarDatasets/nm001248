@@ -1,0 +1,38 @@
+# Integrative EEG/fMRI Evidence for a Multi-scale Network underlying Self-Face and Personal-Object Recognition
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Integrative EEG/fMRI Evidence for a Multi-scale Network underlying Self-Face and Personal-Object Recognition. This deposit contains 30 participant(s); 30 EEG recording(s); task(s): ownership. Source record: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JFZXMB.
+Datasets and analysis scripts for the findings presented in the publication: "Integrative EEG/fMRI Evidence for a Multi-Scale Network Underlying Self-Face and Personal-Object Recognition."
+
+This BIDS dataset contains 30 recordings (30 BDF) from 30 subject labels, 32.1 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Asanowicz, Dariusz. "Integrative EEG/fMRI Evidence for a Multi-scale Network underlying Self-Face and Personal-Object Recognition". https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JFZXMB. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Integrative EEG/fMRI Evidence for a Multi-scale Network underlying Self-Face and Personal-Object Recognition, https://doi.org/10.7910/DVN/JFZXMB (CC0-1.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1016/j.cortex.2026.09.020
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 30 subject labels result.
+
+## What was left out
+Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The fMRI experimental protocol was approved by the local ethics committee at the Jagiellonian University in Krakow. The experimental protocols were approved by the local ethics committee at Jagiellonian University.
+
+## At a glance
+
+- 30 participant(s); 30 EEG recording(s); task(s): ownership; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-identical; details in Conversion above).

@@ -1,0 +1,19 @@
+{
+  "TaskName": "Self-face and personal-object ownership categorization",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3911.9990234375,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 40,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "The same 30 participants categorized images of faces and objects as 'mine' or 'others' during EEG (and, in a separate experiment, fMRI) (Cortex abstract)."
+}

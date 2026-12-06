@@ -1,0 +1,24 @@
+{
+  "Name": "Integrative EEG/fMRI Evidence for a Multi-scale Network underlying Self-Face and Personal-Object Recognition",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Asanowicz, Dariusz"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/JFZXMB",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JFZXMB"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2026.09.020",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JFZXMB"
+  ],
+  "EthicsApprovals": [
+    "The fMRI experimental protocol was approved by the local ethics committee at the Jagiellonian University in Krakow. The experimental protocols were approved by the local ethics committee at Jagiellonian University."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
