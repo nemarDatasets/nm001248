@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Asanowicz, Dariusz": {
+      "orcid": "0000-0001-7475-2086"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/JFZXMB",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2026.09.020",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001248",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001248",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Integrative EEG/fMRI Evidence for a Multi-scale Network underlying Self-Face and Personal-Object Recognition",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.58 GB (32 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains raw EEG recordings (BDF, 1024 Hz, Biosemi) from 30 participants performing an ownership task involving self-face and personal-object recognition. It accompanies a study that integrates EEG and fMRI evidence for a multi-scale network underlying self-related recognition. It is a signal-identical BIDS conversion of the original Harvard Dataverse release.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 1024 Hz during an ownership task. The BDF files were copied unmodified, with only header date, patient and recording fields anonymised. The associated fMRI protocol was approved by the local ethics committee at Jagiellonian University.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fMRI"
+    },
+    {
+      "term": "self-face recognition"
+    },
+    {
+      "term": "personal object recognition"
+    },
+    {
+      "term": "self-processing"
+    },
+    {
+      "term": "ownership"
+    }
+  ],
+  "source_hash": "bf5b7ebb3dc5ee3fd349728cf7d138faff04953b6d4a2c81ac32b51f8a19a445"
+}
