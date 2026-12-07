@@ -1,3 +1,10 @@
+1.0.2 2026-12-07
+  - README rewritten: states that this is the raw EEG part only (no fMRI or fNIRS data), the source record version, that all 30 files of the record were converted and nothing was left out, the participant count from the publication, the task label, the channel layout including the eight external inputs, and the NeuralReport summary.
+  - Corrected a README sentence that said the source file names carry no subject labels; the subject labels are the source file names.
+  - SourceDatasets now pins Dataverse version 1.0 of doi:10.7910/DVN/JFZXMB.
+  - EthicsApprovals now quotes only the approval sentence of the EEG experiment; the sentence about the fMRI protocol was removed.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
