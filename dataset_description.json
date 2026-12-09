@@ -21,5 +21,6 @@
     "The experimental protocols were approved by the local ethics committee at Jagiellonian University."
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the source record (Asanowicz, 2026, Harvard Dataverse, doi:10.7910/DVN/JFZXMB, version 1.0) and the publication Kotlewska et al. (2026), Cortex 205:340-376, doi:10.1016/j.cortex.2026.09.020."
+  "HowToAcknowledge": "Please cite the source record (Asanowicz, 2026, Harvard Dataverse, doi:10.7910/DVN/JFZXMB, version 1.0) and the publication Kotlewska et al. (2026), Cortex 205:340-376, doi:10.1016/j.cortex.2026.09.020.",
+  "DatasetDOI": "10.82901/nemar.nm001248"
 }
